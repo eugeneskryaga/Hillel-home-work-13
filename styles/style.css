@@ -1,0 +1,59 @@
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.square, .rectangle, .circle, .ellipse {
+    stroke-width: 5px;
+}
+
+.square {
+    stroke: darkcyan;
+    fill: lightblue;
+    transition: fill 500ms ease-in-out, stroke 500ms ease-in-out;
+}
+
+.rectangle {
+    stroke: darkolivegreen;
+    fill: lightseagreen;
+    transition: fill 500ms ease-in-out, stroke 500ms ease-in-out;
+}
+
+.circle {
+    stroke: darkorchid;
+    fill: lightpink;
+    transition: fill 500ms ease-in-out, stroke 500ms ease-in-out;
+}
+
+.ellipse {
+    stroke: darkkhaki;
+    fill: lightgoldenrodyellow;
+    transition: fill 500ms ease-in-out, stroke 500ms ease-in-out;
+}
+
+.square:hover {
+    stroke: cyan;
+    fill: aquamarine;
+}
+
+.rectangle:hover {
+    stroke: darkgreen;
+    fill: seagreen;
+}
+
+.circle:hover {
+    stroke: plum;
+    fill: palevioletred;
+}
+
+.ellipse:hover {
+    stroke: gold;
+    fill: bisque;
+}
